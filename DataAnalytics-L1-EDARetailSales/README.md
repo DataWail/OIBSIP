@@ -1,4 +1,4 @@
-# Task 1 — Exploratory Data Analysis on Retail Sales
+# Task 1  Exploratory Data Analysis on Retail Sales
 
 Oasis Infobyte Data Analytics Internship
 
